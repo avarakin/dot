@@ -81,3 +81,10 @@ Instead:
 
 If a genuine whole-system search seems necessary, **stop and ask the user
 first**, explaining why and what roots you propose.
+
+## Pre-Approved Scratch Space
+
+Writes confined to `/tmp/opencode` — creating, editing, and deleting files —
+are scratch work, not system modifications. They need no plan or approval.
+This exemption covers that directory only; every other rule here still
+applies everywhere else.
