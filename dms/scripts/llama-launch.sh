@@ -6,7 +6,7 @@ trap 'kill %1 2>/dev/null' EXIT
 
 # ── Launcher selection ──────────────────────────────────────────────
 # Change MODE to switch between launchers.
-MODE="${LLAMA_LAUNCH_MODE:-preset}"
+MODE="${LLAMA_LAUNCH_MODE:-laptop}"
 # ─────────────────────────────────────────────────────────────────────
 
 case "$MODE" in
@@ -61,23 +61,21 @@ preset)
 #        --spec-type draft-mtp --spec-draft-n-max 2  --chat-template-kwargs '{"preserve_thinking":true}' --metrics
 #    ;;
 
-#laptop)
-#    /usr/bin/llama-server \
-#      --model /home/alex/ai/models/Qwen3.6-35B-A3B-UD-IQ3_XXS.gguf \
-#      --host 0.0.0.0 \
-#      -t 16 \
-#      --ctx-size 128000 \
-#      --cache-type-k q8_0 \
-#      --cache-type-v q8_0 \
-#      --flash-attn on \
-#      --reasoning off \
-#      --jinja \
-#      --batch-size 32768 \
-#      --ubatch-size 2048 \
-#      --cont-batching \
-#      --no-context-shift \
-#      --defrag-thold 0.1
-#    ;;
+laptop)
+    /ssd/models/llama-server \
+      --model /ssd/models/Qwen3.6-35B-A3B-UD-IQ3_XXS.gguf \
+      --host 0.0.0.0 \
+      -t 16 \
+      --cache-type-k q4_0 \
+      --cache-type-v q4_0 \
+      --flash-attn on \
+      --reasoning off \
+      --jinja \
+      -c 60000 \
+      --cont-batching \
+      --no-context-shift \
+      --defrag-thold 0.1
+    ;;
 
 *)
     echo "Unknown MODE '$MODE' (expected: preset)" >&2

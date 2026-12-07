@@ -11,11 +11,13 @@
     "npm:pi-loop-police",
     "npm:pi-collab",
     "npm:pi-web-access",
-    "npm:@narumitw/pi-plan-mode"
+    "npm:@narumitw/pi-plan-mode",
+    "npm:pi-opencode-free"
   ],
   "extensionChangelogVersions": {
     "{\"source\":\"npm:pi-docparser\",\"scope\":\"user\"}": "4.0.0",
-    "{\"source\":\"npm:pi-web-access\",\"scope\":\"user\"}": "0.35.0"
+    "{\"source\":\"npm:pi-web-access\",\"scope\":\"user\"}": "0.35.0",
+    "{\"source\":\"npm:pi-free\",\"scope\":\"user\"}": "2.8.6"
   },
   "hideThinkingBlock": true,
   "steeringMode": "one-at-a-time"
