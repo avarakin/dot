@@ -399,7 +399,10 @@ Cold-boot UI appears in ~105 s (systemd's `local-fs` target is gated by `dev-sda
 10 s, retry once before believing anything is broken.
 
 **Stuck-in-fastboot recovery (easiest known fix, verified 2026-12-05).** When the phone lands on the
-ABL fastboot menu and stays there across reboots, fix it from the host — no TWRP/EDL needed:
+ABL fastboot menu and stays there across reboots, fix it from the host — no TWRP/EDL needed.
+**Rescue stations: ws AND q530** (both Arch, `android-tools` installed). One-command version on
+either machine: `g8-fastboot-rescue.sh` (dot repo `dms/scripts/`; auto-verifies md5, `--flash` to
+write). q530 image copy: `~/g8-recovery/boot_a_AGNOS-R2.img` (outside git; md5-checked). Manual:
 
 ```sh
 fastboot devices                                   # ABL fastboot = USB 18d1:d00d
