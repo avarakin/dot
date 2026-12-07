@@ -16,5 +16,7 @@
   "extensionChangelogVersions": {
     "{\"source\":\"npm:pi-docparser\",\"scope\":\"user\"}": "4.0.0",
     "{\"source\":\"npm:pi-web-access\",\"scope\":\"user\"}": "0.35.0"
-  }
+  },
+  "hideThinkingBlock": true,
+  "steeringMode": "one-at-a-time"
 }

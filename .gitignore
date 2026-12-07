@@ -7,3 +7,5 @@ dms/.config/alacritty/local.toml
 dms/.config/kitty/local.conf
 dms/.pi/agent/extensions/herdr-agent-state.ts
 dms/ai/basalt/basalt_config.totals*.json
+# never commit phone/system images
+*.img
