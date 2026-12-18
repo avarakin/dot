@@ -16,8 +16,13 @@
           "compat": {
             "thinkingFormat": "chat-template",
             "chatTemplateKwargs": {
-              "enable_thinking": { "$var": "thinking.enabled" },
-              "reasoning_effort": { "$var": "thinking.effort", "omitWhenOff": true }
+              "enable_thinking": {
+                "$var": "thinking.enabled"
+              },
+              "reasoning_effort": {
+                "$var": "thinking.effort",
+                "omitWhenOff": true
+              }
             }
           }
         },
@@ -34,8 +39,13 @@
           "compat": {
             "thinkingFormat": "chat-template",
             "chatTemplateKwargs": {
-              "enable_thinking": { "$var": "thinking.enabled" },
-              "reasoning_effort": { "$var": "thinking.effort", "omitWhenOff": true }
+              "enable_thinking": {
+                "$var": "thinking.enabled"
+              },
+              "reasoning_effort": {
+                "$var": "thinking.effort",
+                "omitWhenOff": true
+              }
             }
           }
         },
@@ -52,8 +62,13 @@
           "compat": {
             "thinkingFormat": "chat-template",
             "chatTemplateKwargs": {
-              "enable_thinking": { "$var": "thinking.enabled" },
-              "reasoning_effort": { "$var": "thinking.effort", "omitWhenOff": true }
+              "enable_thinking": {
+                "$var": "thinking.enabled"
+              },
+              "reasoning_effort": {
+                "$var": "thinking.effort",
+                "omitWhenOff": true
+              }
             }
           }
         },
@@ -71,7 +86,9 @@
           "compat": {
             "thinkingFormat": "chat-template",
             "chatTemplateKwargs": {
-              "reasoning_effort": { "$var": "thinking.effort" }
+              "reasoning_effort": {
+                "$var": "thinking.effort"
+              }
             }
           }
         },
@@ -89,7 +106,33 @@
           "compat": {
             "thinkingFormat": "chat-template",
             "chatTemplateKwargs": {
-              "reasoning_effort": { "$var": "thinking.effort" }
+              "reasoning_effort": {
+                "$var": "thinking.effort"
+              }
+            }
+          }
+        },
+        "Qwen4-35B-A3B": {
+          "reasoning": true,
+          "thinkingLevelMap": {
+            "off": "off",
+            "minimal": "low",
+            "low": "low",
+            "medium": "high",
+            "high": "high",
+            "xhigh": "xhigh",
+            "max": "xhigh"
+          },
+          "compat": {
+            "thinkingFormat": "chat-template",
+            "chatTemplateKwargs": {
+              "enable_thinking": {
+                "$var": "thinking.enabled"
+              },
+              "reasoning_effort": {
+                "$var": "thinking.effort",
+                "omitWhenOff": true
+              }
             }
           }
         }

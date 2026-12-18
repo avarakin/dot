@@ -2,7 +2,7 @@
   "lastChangelogVersion": "1.6.0",
   "theme": "terminal",
   "defaultProvider": "llama.cpp",
-  "defaultModel": "Qwen3.8-Flash-Next UD-IQ3_XXS",
+  "defaultModel": "Qwen4-35B-A3B",
   "defaultThinkingLevel": "medium",
   "packages": [
     "npm:pi-terminal-theme",

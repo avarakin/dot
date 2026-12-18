@@ -3,7 +3,7 @@
 hl.bind("mouse:276", hl.dsp.window.fullscreen({ mode = "maximized", action = "toggle" }))
 hl.bind("mouse:275", hl.dsp.window.close())
 hl.bind("SUPER + U", hl.dsp.exec_cmd("systemctl suspend"))
-hl.bind("SUPER + L", hl.dsp.exec_cmd("alacritty -e env LLAMA_LAUNCH_MODE=preset ~/scripts/llama-launch.sh"))
+hl.bind("SUPER + L", hl.dsp.exec_cmd("~/scripts/llm.sh"))
 hl.bind("SUPER + RETURN", hl.dsp.exec_cmd("kitty"))
 
 -- Kill session (classic X11 Ctrl+Alt+Backspace)

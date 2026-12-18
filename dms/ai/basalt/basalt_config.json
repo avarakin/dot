@@ -2,6 +2,15 @@
   "version": 2,
   "models": [
     {
+      "model": "/ssd/data/ai/models/Qwen4-35B-A3B-NVFP4.basalt",
+      "gpu": "0",
+      "kv": "int8",
+      "max-running" : 3,
+      "max-context": 600000,
+      "fit-max-tokens": true,
+      "vision": "dynamic"
+    },
+    {
       "model": "/ssd/data/ai/models/Inkling-2-Mini-NVFP4-MX8.basalt",
       "gpu": "0",
       "kv": "fp8",
@@ -32,11 +41,12 @@
     }
   ],
   "engine": {
-    "spec": 8
+    "spec": 8,
+    "ple-io": "ram"
   },
   "server": {
     "host": "0.0.0.0",
     "port": 8080,
-    "lazy": true
+    "lazy": false
   }
 }
