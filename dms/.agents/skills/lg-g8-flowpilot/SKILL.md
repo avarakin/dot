@@ -383,6 +383,17 @@ gate comfortable (0.42°) instead.
 `controlsd`/`lib/latcontrol_torque` roll compensation + `calc_curvature(..., lp.roll)`. Nothing else
 subscribes to the raw IMU topics directly, so the published frame contract is intact.
 
+### 1.14 Sister device — the Ubuntu Touch port phone (flowpilot_os)
+
+A second G8 runs the **sunnypilot-on-Ubuntu-Touch port** (not AGNOS): Ubuntu 24.04 rootfs,
+openela `4.14.355` kernel, tree at `/userdata/openpilot` (branch `lg_g8_port`), runtime in
+`/userdata/g8-work`. Access: `ssh comma@<ip>` (currently `192.168.1.249`, DHCP; sudo password
+`1234`; `phablet` is the UT-image default user, still present for the Lomiri UI autologin).
+Since 2026-12-19 it boots into the **`g8-chooser` boot menu** (panel menu: Ubuntu Touch /
+sunnypilot / Shutdown / Reboot, 5 s timeout → previous selection in `/userdata/g8-work/last-session`)
+instead of straight into sunny; the UI's Power Off button returns to that menu. Full record:
+`COMMA_PORT.md` §57 (port project dir `lg-g8-ubuntu`).
+
 ---
 
 ## 2. Operating the device
