@@ -395,19 +395,18 @@ ssh comma@<wifi-ip>                     # cable-free; nmcli -f DEVICE,IP4.ADDRES
 sudo -n <cmd>                           # passwordless root
 ```
 Cold-boot UI appears in ~105 s (systemd's `local-fs` target is gated by `dev-sdaXX.device` units at
-~36 s). A hard power-cut often drops the next boot back to the fastboot menu — power fully off, wait
-10 s, retry once before believing anything is broken.
+~36 s). A hard power-cut often drops the next boot back to the fastboot menu — if it lands there,
+flash immediately (recovery below); a plain `fastboot reboot` or power-cycle retry only loops back.
 
-**Stuck-in-fastboot recovery (easiest known fix, verified 2026-12-05).** When the phone lands on the
-ABL fastboot menu and stays there across reboots, fix it from the host — no TWRP/EDL needed.
+**Stuck-in-fastboot recovery (easiest known fix, verified 2026-12-05, re-verified 2026-12-19).** When the phone lands on the
+ABL fastboot menu, fix it from the host — no TWRP/EDL needed. **A plain `fastboot reboot` is useless —
+the phone loops straight back to the fastboot menu; flash immediately, don't bother rebooting first.**
 **Rescue stations: ws AND q530** (both Arch, `android-tools` installed). One-command version on
-either machine: `g8-fastboot-rescue.sh` (dot repo `dms/scripts/`; auto-verifies md5, `--flash` to
-write). q530 image copy: `~/g8-recovery/boot_a_AGNOS-R2.img` (outside git; md5-checked). Manual:
+either machine: `g8-fastboot-rescue.sh` (dot repo `dms/scripts/`; auto-verifies md5, flashes
+immediately). q530 image copy: `~/g8-recovery/boot_a_AGNOS-R2.img` (outside git; md5-checked). Manual:
 
 ```sh
 fastboot devices                                   # ABL fastboot = USB 18d1:d00d
-timeout 15 fastboot reboot                          # try plain exit first (accidental entry)
-# if it loops back to the fastboot menu again:
 timeout 120 fastboot flash boot_a ~/.agents/skills/lg-g8-flowpilot/assets/boot_a_AGNOS-R2.img
 timeout 15 fastboot reboot                         # boots AGNOS normally, UI in ~105 s
 ```
