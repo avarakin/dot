@@ -31,6 +31,10 @@ For every prompt, follow this sequence:
      again and explicitly re-approved before execution continues. A
      user edit request is not itself an approval of the revised plan.
    - Proceed only after explicit approval.
+   - In OpenCode, request the approval via the `question` tool
+     (clickable options — e.g. Proceed / Revise / Cancel) rather than
+     a plain-text "Proceed?". Always end the turn while awaiting the
+     answer.
    - **HARD STOP: the moment you present a plan and ask for approval, you MUST end your turn.** Do not execute any part of the plan — not even the first step — in the same turn you asked. A trailing "Proceed?" / "Approved?" is a question, not permission. The plan runs only in a *later* turn, after the user's explicit yes. If you catch yourself about to call a modifying tool in the same message that asks for approval, stop.
 4. **If it does not modify the system** (read-only: reading files, searching, analysis, answering questions, web searches, web fetches) — proceed without asking.
 
