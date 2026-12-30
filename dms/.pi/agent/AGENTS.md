@@ -1,3 +1,7 @@
+# Prime Directive
+
+Every time you reply to the user, provide a **tl/dr** version at the end of the reply.
+
 # Approval-First Workflow — NEVER skip this step
 
 For every prompt, follow this sequence:
