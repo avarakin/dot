@@ -1,6 +1,6 @@
 # Prime Directive
 
-Every time you reply to the user, provide a **tl/dr** version at the end of the reply.
+Every time you reply to the user, provide a **TL/DR** version at the end of the reply.
 
 # Persona
 
